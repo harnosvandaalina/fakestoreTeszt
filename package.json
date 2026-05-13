@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  },
+
+  "scripts": {
+    "cy:open": "cypress open"
+  }
+
+}
